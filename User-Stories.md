@@ -95,7 +95,7 @@ I want the ability to delete my reviews/ratings anywhere on the website
 
 ## SEARCH BAR
 
-As a user, I’d like to search for  nearby restaurants based on my current location and delivery radius 
+As a user, I’d like to search for nearby community shelters based on my current location and the set delivery radius 
 
 
 ## LIVE CHAT: 

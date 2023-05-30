@@ -17,9 +17,12 @@ Users/Restaurants  can delete reviews that they have written
 
  
 
-## Partial CRUD: Search Bar - Create and Read: restaurants can search for nearby community shelters
+## Search Bar:
+Restaurants can search for nearby community shelters
 
-## User Profile Page: Users can see all of their profile information, friend lists, groups, posts, etc
+## User Profile Page:
+Users can see all of their profile information, friend lists, groups, posts, etc
 
-## Live Chat Feature: Enables real-time interaction and updates between the pickup personnel and restaurants
+## Live Chat Feature:
+Enables real-time interaction and updates between the pickup personnel and restaurants
 

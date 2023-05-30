@@ -21,5 +21,5 @@ Users/Restaurants  can delete reviews that they have written
 
 ## User Profile Page: Users can see all of their profile information, friend lists, groups, posts, etc
 
-## LIVE CHAT FEATURE: Interaction between pickup person and restaurant
+## Live Chat Feature: Enables real-time interaction and updates between the pickup personnel and restaurants
 
